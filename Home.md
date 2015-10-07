@@ -1,4 +1,5 @@
-Welcome to the telegram_manga_reader wiki!
+#telegram_manga_reader
+#a simple telegram manga reader chat bot
 
 **Introduction**
 
