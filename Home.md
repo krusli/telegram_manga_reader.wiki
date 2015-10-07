@@ -1,6 +1,7 @@
 Welcome to the telegram_manga_reader wiki!
 
 **Introduction**
+
 I created this python-based Telegram manga reader bot to read manga using the MangaEden JSON API in Telegram. Read manga together with your friends! Invite the bot along to your group chat (be sure to turn off privacy using '/setprivacy' with BotFather!) This bot is a good example of using lists in Python to process inputs and using the 'requests' library in Python.
 
 If you need any help in setting up a bot, refer to the [Telegram Bot documentation](https://core.telegram.org/bots)
